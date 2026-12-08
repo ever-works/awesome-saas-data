@@ -1,0 +1,10 @@
+name: "IMBA Wallet"
+description: "Prepaid agentic payments, virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, and 20,000+ gift cards via Ed25519 OpenAPI 3.0.3 and hosted MCP servers with zero crypto-withdrawal endpoints."
+source_url: "https://imbawallet.com/"
+category: "Agentic Payments"
+tags:
+  - "free-plan"
+  - "mcp"
+  - "payments"
+icon_url: "https://imbawallet.com/assets/imba_wallet_logo.png"
+markdown: "## Overview\n\nIMBA Wallet provides multi-chain crypto wallets (USDT TRC-20/TON, TON, BTC), virtual Visa/Mastercard cards with Apple Pay, Google Pay, and 3-D Secure, 150+ country travel eSIMs, 20,000+ digital gift cards, and Ed25519-signed prepaid Agent API & MCP servers with zero crypto-withdrawal endpoints.\n\n## Key Features\n\n- Keyless read-only Docs MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 prepaid Spend MCP (`https://imbawallet.com/mcp/spend`)\n- OpenAPI 3.0.3 spec (`https://imbawallet.com/openapi/agent.json`) and A2A Agent Card\n- 40% Lifetime RevShare direct affiliate program (`https://cpa.imbawallet.com/`)\n\n## Pricing\n\nFree API/MCP access and wallet registration; prepaid pay-as-you-go spend.\n"
