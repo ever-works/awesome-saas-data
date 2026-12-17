@@ -1,0 +1,10 @@
+name: "Marly"
+description: "AI clip generator for streamers: paste a Twitch, Kick or TikTok VOD link (or upload a video) and get captioned 9:16 vertical Shorts with AI-picked highlights at up to 60fps. Free tier with no signup."
+source_url: "https://marly.studio/"
+category: "Creator Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/marly.studio.ico"
+markdown: "## Pricing\n\nFreemium. Free tier includes weekly clip hours with a small watermark; paid tiers remove the watermark and raise limits.\n\n## Links\n\n- Website: <https://marly.studio/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/marly-studio)\n"
+updated_at: "2026-12-18 00:00"
