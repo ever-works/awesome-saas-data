@@ -1,12 +1,13 @@
 name: "Autotouch AI"
-description: "AI outbound sales agent platform with Account Discovery, Deep Research, LinkedIn & Email Sequencing, a Parallel Dialer, 2-way HubSpot and Attio CRM sync, and an MCP server."
-source_url: "https://www.autotouch.ai"
+description: "Sales engagement platform where AI agents research prospects, find work emails and mobile numbers, and draft outreach. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval."
+source_url: "https://www.autotouch.ai/"
 category: "AI Sales Tools"
 tags:
-  - ai-powered
-  - automation
-  - mcp
-  - saas
-  - paid
+  - "ai-powered"
+  - "automation"
+  - "mcp"
+  - "saas"
+  - "paid"
 icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
-markdown: "Autotouch AI is an AI outbound sales agent platform built for B2B revenue teams. It handles Account Discovery, Deep Research, multi-channel Email and LinkedIn sequencing, and Parallel Dialing while giving reps full review and control before any message goes out.\n\n### Key Capabilities\n- **Account Discovery & Deep Research**: Finds target accounts and decision-makers, then synthesizes verified buying signals and company context automatically.\n- **Email & LinkedIn Sequencing**: Drafts personalized, research-backed outbound sequences across email and LinkedIn with human-in-the-loop approval before messages are sent.\n- **Parallel Dialer**: Built-in parallel dialing to connect with live prospects faster alongside automated email and LinkedIn touches.\n- **2-Way CRM Sync**: Native two-way sync with HubSpot and Attio so accounts, contacts, and outbound activity stay aligned.\n- **MCP Integration**: Connect Autotouch AI directly to ChatGPT, Claude, and other MCP clients via `https://app.autotouch.ai/api/connected-apps/mcp`.\n\n### Pricing\n- **Free Trial**: Try free with 50 credits and an interactive live demo.\n- **Starter**: $299/month.\n- **Growth**: From $599/month.\n\n### Links\n- [Website](https://www.autotouch.ai)\n- [MCP & API Docs](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)\n- [Parallel Dialer](https://www.autotouch.ai/product/parallel-dialer)\n- [GitHub MCP Repo](https://github.com/Autotouch-AI/autotouch-mcp)\n- [LinkedIn](https://www.linkedin.com/company/autotouch-ai/)\n"
+markdown: "Autotouch AI is a sales engagement platform for B2B teams. AI agents research prospects, find contact details and draft outreach.\n\n### Key Capabilities\n- **Research**: Finds target companies and people, runs account research, and looks up work emails and mobile numbers across 5 providers.\n- **Sequences**: Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval.\n- **Dialer**: A parallel and power dialer that calls up to 6 lines at once. A person speaks on every call.\n- **CRM sync**: Two-way sync with Attio and HubSpot is an add-on on Growth, included in Enterprise.\n- **MCP server**: ChatGPT, Claude and other MCP clients connect through `https://app.autotouch.ai/api/connected-apps/mcp` after a sign-in.\n\n### Pricing\n- **Trial**: 50 free credits and an interactive demo.\n- **Starter**: $299 a month (1 seat, 5,000 credits).\n- **Growth**: from $599 a month (2 seats, 12,000 credits).\n- **Enterprise**: custom.\n\n### Links\n- [Website](https://www.autotouch.ai)\n- [MCP docs](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)\n- [Parallel Dialer](https://www.autotouch.ai/product/parallel-dialer)\n- [MCP server documentation on GitHub](https://github.com/Autotouch-AI/autotouch-mcp)\n- [LinkedIn](https://www.linkedin.com/company/autotouch-ai/)\n"
+updated_at: "2026-12-25 09:15"

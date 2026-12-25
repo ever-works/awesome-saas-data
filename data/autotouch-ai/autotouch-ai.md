@@ -1,20 +1,21 @@
-Autotouch AI is an AI outbound sales agent platform built for B2B revenue teams. It handles Account Discovery, Deep Research, multi-channel Email and LinkedIn sequencing, and Parallel Dialing while giving reps full review and control before any message goes out.
+Autotouch AI is a sales engagement platform for B2B teams. AI agents research prospects, find contact details and draft outreach.
 
 ### Key Capabilities
-- **Account Discovery & Deep Research**: Finds target accounts and decision-makers, then synthesizes verified buying signals and company context automatically.
-- **Email & LinkedIn Sequencing**: Drafts personalized, research-backed outbound sequences across email and LinkedIn with human-in-the-loop approval before messages are sent.
-- **Parallel Dialer**: Built-in parallel dialing to connect with live prospects faster alongside automated email and LinkedIn touches.
-- **2-Way CRM Sync**: Native two-way sync with HubSpot and Attio so accounts, contacts, and outbound activity stay aligned.
-- **MCP Integration**: Connect Autotouch AI directly to ChatGPT, Claude, and other MCP clients via `https://app.autotouch.ai/api/connected-apps/mcp`.
+- **Research**: Finds target companies and people, runs account research, and looks up work emails and mobile numbers across 5 providers.
+- **Sequences**: Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval.
+- **Dialer**: A parallel and power dialer that calls up to 6 lines at once. A person speaks on every call.
+- **CRM sync**: Two-way sync with Attio and HubSpot is an add-on on Growth, included in Enterprise.
+- **MCP server**: ChatGPT, Claude and other MCP clients connect through `https://app.autotouch.ai/api/connected-apps/mcp` after a sign-in.
 
 ### Pricing
-- **Free Trial**: Try free with 50 credits and an interactive live demo.
-- **Starter**: $299/month.
-- **Growth**: From $599/month.
+- **Trial**: 50 free credits and an interactive demo.
+- **Starter**: $299 a month (1 seat, 5,000 credits).
+- **Growth**: from $599 a month (2 seats, 12,000 credits).
+- **Enterprise**: custom.
 
 ### Links
 - [Website](https://www.autotouch.ai)
-- [MCP & API Docs](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)
+- [MCP docs](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)
 - [Parallel Dialer](https://www.autotouch.ai/product/parallel-dialer)
-- [GitHub MCP Repo](https://github.com/Autotouch-AI/autotouch-mcp)
+- [MCP server documentation on GitHub](https://github.com/Autotouch-AI/autotouch-mcp)
 - [LinkedIn](https://www.linkedin.com/company/autotouch-ai/)
