@@ -1,5 +1,5 @@
 name: "12happy"
-description: "Hosted uptime monitoring and public status pages for websites, APIs, servers and cron jobs. Every failure is confirmed from a second location before alerting. Free plan with 50 monitors checked every 5 minutes; Pro from $12 a month."
+description: "Hosted uptime monitoring and public status pages for websites, APIs, servers and cron jobs. By default a failure is confirmed from a second location before alerting. Free plan with 50 monitors checked every 5 minutes; Pro from $12 a month."
 source_url: "https://www.12hpy.com/?utm_source=ever-works&utm_medium=listing&utm_campaign=listings-2026-11"
 category: "Uptime Monitoring"
 tags:
@@ -8,5 +8,5 @@ tags:
   - "free-plan"
   - "mcp"
 icon_url: "https://icons.duckduckgo.com/ip3/www.12hpy.com.ico"
-markdown: "## Overview\n\n12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. Every failure is confirmed from a second location before anyone is alerted.\n\n## Features\n\n- HTTP(S), keyword, ping and TCP port monitors\n- Heartbeat (cron) and DNS monitors on Pro\n- Public status pages with 90 days of uptime, on your own domain on paid plans\n- Alerts by email, Slack, Telegram and push to the iPhone and Android apps; SMS and webhooks on paid plans\n- REST API and an open-source MCP server for AI assistants\n\n## Pricing\n\n- Free: 50 monitors, checked every 5 minutes\n- Pro: $15 a month ($12 billed yearly), 100 monitors as often as every 30 seconds\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/12happy)\n"
+markdown: "## Overview\n\n12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. By default a failure is confirmed from a second location before anyone is alerted.\n\n## Features\n\n- HTTP(S), keyword, ping and TCP port monitors\n- Heartbeat (cron) and DNS monitors on Pro\n- Public status pages with 90 days of uptime, on your own domain on paid plans\n- Alerts by email, Slack, Telegram and push to the iPhone and Android apps; SMS and webhooks on paid plans\n- REST API and an open-source MCP server for AI assistants\n\n## Pricing\n\n- Free: 50 monitors, checked every 5 minutes\n- Pro: $15 a month ($12 billed yearly), 100 monitors as often as every 30 seconds\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/12happy)\n"
 updated_at: "2026-12-07 16:53"
