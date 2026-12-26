@@ -1,0 +1,11 @@
+name: "Modelfy 3D"
+description: "Browser tool that turns a photo or a text prompt into a 3D model for printing, games and product work, with GLB download on the free plan and STL, OBJ and USDZ export on paid plans."
+source_url: "https://modelfy.art/"
+category: "AI Design Tools"
+tags:
+  - "ai-powered"
+  - "saas"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/modelfy.art.ico"
+markdown: "## Overview\n\nModelfy 3D generates 3D models from images or text and shows them in a viewer before download. A 3D viewer, file converters and a 3D text tool run in the browser for free, without an account.\n\nIt is run by ZheLogic, LLC.\n\n## Pricing\n\n- Free: limited one-time welcome credits and GLB download, no PBR textures\n- Pro: $15 a month for 1,000 credits\n- Max: $39 a month for 4,000 credits\n\nCredits for failed runs are returned.\n\n## Links\n\n- Website: <https://modelfy.art/>\n- Pricing: <https://modelfy.art/pricing>\n"
+updated_at: "2026-12-26 08:08"

@@ -1,0 +1,11 @@
+name: "CiteRepair"
+description: "Checks whether ChatGPT, Gemini and Google AI Overviews name or link to a website when buyers ask a question, shows the full answers with their sources, and drafts an llms.txt, JSON-LD or page outline to close the gaps."
+source_url: "https://citerepair.com/"
+category: "GEO Tools"
+tags:
+  - "ai-powered"
+  - "saas"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/citerepair.com.ico"
+markdown: "## Overview\n\nCiteRepair asks AI tools a set of buyer questions for a chosen country, with web search on, and shows each full answer with the pages it used. Questions that contain the brand name are left out of the score. The same questions can be run again later and compared side by side.\n\nThe site says itself that an llms.txt or JSON-LD file will not get a page into AI answers on its own.\n\n## Pricing\n\n- Free: 1 check a day without an account, 2 when signed in, up to 5 questions, while the shared daily total lasts\n- Starter: $29 a month for 100 AI answers and 1 website\n- Team: $79 a month for 400 AI answers and 3 websites\n\nPaid plans can add Perplexity, Google AI Mode and Claude, and weekly checks.\n\n## Links\n\n- Website: <https://citerepair.com/>\n- Pricing: <https://citerepair.com/pricing>\n"
+updated_at: "2026-12-26 08:08"

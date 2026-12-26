@@ -1,0 +1,12 @@
+name: "Overdrive Lab Agent"
+description: "Hosted MCP connector that lets an AI app draft, review, schedule and publish social posts for a brand on X, Facebook, Instagram, Threads and Bluesky."
+source_url: "https://overdrivelab.com/agents"
+category: "Social Media Tools"
+tags:
+  - "ai-powered"
+  - "saas"
+  - "mcp"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/overdrivelab.com.ico"
+markdown: "## Details\n\nOverdrive Lab Agent is a hosted MCP server with OAuth sign-in. From a compatible AI app you can draft posts in the brand's voice, review them, schedule or publish them, and check results. It publishes to X, Facebook, Instagram, Threads and Bluesky; TikTok and Pinterest are in preview.\n\n## Pricing\n\nPaid, $24.99 a month per brand after a 7-day trial that needs a card. Each month includes 10 posts written by Overdrive Lab and 30 X posts with a link. The full Overdrive Lab workspace is a separate private beta with an application.\n\n## Links\n\n- Website: <https://overdrivelab.com/agents>\n- MCP: <https://mcp.overdrivelab.com/mcp>\n"
+updated_at: "2026-12-26 08:08"

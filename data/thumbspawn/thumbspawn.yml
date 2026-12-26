@@ -1,0 +1,11 @@
+name: "ThumbSpawn"
+description: "Roblox thumbnail tool that checks how a thumbnail reads at 160 px on a phone, locally in the browser and without an account, and generates 16:9 thumbnails and 512x512 game icons with AI."
+source_url: "https://thumbspawn.com/"
+category: "AI Design Tools"
+tags:
+  - "ai-powered"
+  - "saas"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/thumbspawn.com.ico"
+markdown: "## Overview\n\nThe free inspector checks contrast, text legibility, subject coverage and edge safety of an existing thumbnail on the user's own device. The generator makes thumbnails and matching icons without a watermark, using Seedream 4.5 or Nano Banana 2.\n\nThumbSpawn is for creators aged 13 and over and is not affiliated with Roblox Corporation.\n\n## Pricing\n\n- Free: unlimited local checks; an account adds 3 renders, within a daily limit shared by the whole site\n- Credit packs: $5 for 25 renders or $12 for 80, without expiry\n- Studio: $15 a month for up to 120 renders\n\n## Links\n\n- Website: <https://thumbspawn.com/>\n- Pricing: <https://thumbspawn.com/pricing>\n"
+updated_at: "2026-12-26 08:08"
