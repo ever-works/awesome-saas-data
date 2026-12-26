@@ -1,0 +1,11 @@
+name: "Tatany"
+description: "AI tattoo design generator that turns words, a photo or a name into tattoo artwork in 12 styles, makes traceable stencils from it and previews a design on a photo of the body."
+source_url: "https://tatany.app/"
+category: "AI Design Tools"
+tags:
+  - "ai-powered"
+  - "saas"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/tatany.app.ico"
+markdown: "## Overview\n\nTatany is for people planning a tattoo and for tattoo artists preparing drafts. Besides the generator it has tools for stencils, lettering, cover-ups and virtual try-on. Images are made with GPT Image 2.5 or Nano Banana 2.\n\n## Pricing\n\n- Free: one standard generation a day without an account, and 15 welcome credits with one, for personal use\n- Credit packs: from $9.90 for 400 credits, valid for 10 years\n- Monthly and yearly plans are also sold\n\nPaid plans and packs include commercial use.\n\n## Links\n\n- Website: <https://tatany.app/>\n- Pricing: <https://tatany.app/pricing>\n"
+updated_at: "2026-12-26 08:08"
