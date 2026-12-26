@@ -1,11 +1,11 @@
 name: "12happy"
 description: "12happy is a free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free plan includes 50 monitors checked every 5 minutes. It is a freemium, cloud-hosted uptime monitoring service."
-source_url: "https://12happy.com"
+source_url: "https://www.12hpy.com/"
 category: "AI Testing Tools"
 tags:
   - "freemium"
   - "uptime"
   - "cloud"
-icon_url: "https://icons.duckduckgo.com/ip3/12happy.com.ico"
+icon_url: "https://icons.duckduckgo.com/ip3/www.12hpy.com.ico"
 markdown: "## Overview\n\n12happy is a free uptime service monitoring with status page for your product.\n\n## Features\n\n- Uptime monitoring with status page\n- Apps for iOS and Android\n- Notifications via Slack, Telegram and E-mail\n- Various locations\n- Free plan: 50 monitors checked every 5 minutes\n\n## Pricing\n\nFreemium. Free plan includes 50 monitors checked every 5 minutes.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/12happy)\n"
 updated_at: "2026-12-07 16:53"
