@@ -1,0 +1,11 @@
+name: "VelvetSeal"
+description: "Browser studio for wax-sealed digital letters packed inside #v1 URL fragments, with recipient-timezone midnight countdowns and printable A5 or 4x6 QR postcard PDFs. Free preview with no signup."
+source_url: "https://seal.deepfundai.com/"
+category: "Creator Tools"
+tags:
+  - "free"
+  - "pdf"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/seal.deepfundai.com.ico"
+markdown: "## Details\n\nVelvetSeal creates wax-sealed digital letters that stay locked until a chosen date and time zone, such as midnight on New Year. Free text letters are compressed into the `#v1=` URL fragment in browser memory, so the message stays out of server databases and HTTP logs. Each letter can also be exported locally as a printable A5 or 4x6 QR postcard PDF.\n\n- Runs in browser memory under `CSP connect-src 'none'` with zero cookies\n- 390px mobile layout places the wax-seal envelope stage above the fold\n- Optional unlock passcode stored only as a truncated SHA-256 hash inside the fragment\n- Up to 5 Polaroid photos can be previewed locally in browser RAM (not included in the free text fragment)\n- Built-in procedural Web Audio ambience (`music-box`, `fireplace`, `rain-piano`)\n\n## Pricing\n\nOpen as a Free Local Preview with no account required and zero ads (`checkoutEnabled: false`).\n\n## Links\n\n- Website: <https://seal.deepfundai.com/>\n- Technical Guide: <https://gist.github.com/lsustc/739cc6120db8b5291a375dc1d70435e2>\n"
+updated_at: "2026-12-31 07:23"
