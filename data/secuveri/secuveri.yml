@@ -1,0 +1,10 @@
+name: "secuveri"
+description: "Swiss identity and age verification API. Checks ID documents with NFC chip reading, selfie liveness and face match, morph and deepfake detection, sanctions/PEP screening and proof of address, with EU hosting (Vienna). Freemium with 50 free verifications per month, then pay per verification."
+source_url: "https://secuveri.com/"
+category: "Identity Verification"
+tags:
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/secuveri.com.ico"
+markdown: "## Pricing\n\nFreemium: 50 verifications free every month and a free sandbox; ID check CHF 0.89, KYC + AML CHF 1.19, age check CHF 0.29 per verification.\n\n## Links\n\n- Website: <https://secuveri.com/>\n- Pricing: <https://secuveri.com/pricing>\n"
+updated_at: "2027-01-01 13:00"
