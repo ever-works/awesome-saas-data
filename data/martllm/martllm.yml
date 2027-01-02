@@ -1,10 +1,10 @@
 name: "MartLLM"
-description: "Hosted API that accepts OpenAI and Anthropic wire formats with one key for every model in its catalog, sends each call to a third-party provider, bills what that provider charged from a prepaid balance, and supports per-key spend limits and per-minute rate limits. Proprietary commercial product."
+description: "Hosted API that accepts OpenAI and Anthropic wire formats with one key for every model in its catalog, sends each call to a third-party provider, bills the price shown for each request from a prepaid balance, and supports per-key spend limits and per-minute rate limits. Proprietary commercial product."
 source_url: "https://martllm.com/docs/quickstart"
 category: "LLM Gateways"
 tags:
   - "managed"
   - "proprietary"
 icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
-markdown: "## Overview\n\nMartLLM (formerly UberLLM) is a hosted API that accepts OpenAI and Anthropic wire formats with one key for every model in its catalog. It sends each call to a third-party provider, bills what that provider charged from a prepaid balance, and supports per-key spend limits and per-minute rate limits.\n\n## Features\n\n- OpenAI and Anthropic wire formats\n- One key for every model in catalog\n- Third-party provider routing\n- Per-key spend limits\n- Per-minute rate limits\n- Prepaid balance billing\n\n## Pricing Model\n\nPrepaid balance billing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://martllm.com/docs/quickstart\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/martllm)\n"
-updated_at: "2026-12-07 16:53"
+markdown: "## Overview\n\nMartLLM (formerly UberLLM) is a hosted API that accepts OpenAI and Anthropic wire formats with one key for every model in its catalog. It sends each call to a third-party provider, bills the price shown for each request from a prepaid balance, and supports per-key spend limits and per-minute rate limits.\n\n## Features\n\n- OpenAI and Anthropic wire formats\n- One key for every model in catalog\n- Third-party provider routing\n- Per-key spend limits\n- Per-minute rate limits\n- Prepaid balance billing\n\n## Pricing Model\n\nPrepaid balance billing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://martllm.com/docs/quickstart\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/martllm)\n"
+updated_at: "2027-01-02 11:30"

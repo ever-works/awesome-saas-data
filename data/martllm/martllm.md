@@ -1,6 +1,6 @@
 ## Overview
 
-MartLLM (formerly UberLLM) is a hosted API that accepts OpenAI and Anthropic wire formats with one key for every model in its catalog. It sends each call to a third-party provider, bills what that provider charged from a prepaid balance, and supports per-key spend limits and per-minute rate limits.
+MartLLM (formerly UberLLM) is a hosted API that accepts OpenAI and Anthropic wire formats with one key for every model in its catalog. It sends each call to a third-party provider, bills the price shown for each request from a prepaid balance, and supports per-key spend limits and per-minute rate limits.
 
 ## Features
 
