@@ -1,0 +1,8 @@
+name: "GenPlenty"
+description: "Design a product visual, edit it with a text prompt and reuse the result as the starting frame for a video."
+source_url: "https://genplenty.com/"
+category: "AI Design Tools"
+tags: ["ai-powered", "paid"]
+icon_url: "https://raw.githubusercontent.com/CreativeValue/genplenty-mcp/main/assets/genplenty.svg"
+markdown: "## Overview\n\nGenPlenty combines image generation, image editing and video creation in a browser workspace. A designer can start with a product photo and describe changes to the scene before animating the selected image.\n\n## Pricing\n\nA paid subscription includes credits shared across image and video tasks. The editor displays a cost estimate before a render starts.\n\n## Links\n\n- [GenPlenty](https://genplenty.com/)\n- [Image editing](https://genplenty.com/image-to-image)\n- [Pricing](https://genplenty.com/pricing)\n"
+updated_at: "2027-01-02 10:14"
